@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "saavn-api",
+  "main": "server/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+
+  "build": { "command": "npx vite build" },
+
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api", "/api/*"]
+  },
+
+  "cache": { "enabled": true },
+
+  "placement": { "region": "aws:ap-south-1" },
+
+  "keep_vars": true,
+  "observability": { "enabled": true }
+}
