@@ -64,23 +64,9 @@ npm run deploy
 | `/api/playlists` | `id` or `link`, `page`, `limit` |
 
 ## Creators
-
-<table align="center">
-  <tr>
-    <td align="center" width="360">
-      <img src="https://itz-murali-images.vercel.app/murali" alt="Murali" width="120" /><br />
-      <b>Murali</b><br />
-      Senior Developer<br />
-      <a href="https://github.com/Itz-Murali">@Itz-Murali</a>
-    </td>
-    <td align="center" width="360">
-      <img src="https://random-images-anya.vercel.app/anya" alt="Anya" width="120" /><br />
-      <b>Anya</b><br />
-      Junior Developer<br />
-      <a href="https://github.com/Itz-Anya">@Itz-Anya</a>
-    </td>
-  </tr>
-</table>
+      
+      
+<img src="https://itz-murali-images.vercel.app/am"/>
 
 ## Credits
 
